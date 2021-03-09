@@ -12,3 +12,4 @@ In order to provision an Entrust Cert, we need to provide the following:
 * LDAP Group Name: for cert responsibility and contact purposes
   * If LDAP (mailing) group does not exist, log in to [dir.jpl.nasa.gov](https://dir.jpl.nasa.gov/groups/index.cgi) to create one
   * Currently use newly created **its_live at jpl dot nasa dot gov** LDAP group
+  * To manage LDAP group (to add/delete members, to change member roles) please use the same [dir.jpl.nasa.gov](https://dir.jpl.nasa.gov/groups/index.cgi) site
