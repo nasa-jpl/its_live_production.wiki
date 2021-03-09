@@ -5,6 +5,10 @@ Since **its-live.jpl.nasa.gov** is a public facing site, we need to have a Publi
 In order to provision an Entrust Cert, we need to provide the following:
 
 * SSL cert common name: **its-live.jpl.nasa.gov**
-* Additional SAN's? (Your site currently doesn't use any SAN's)
+* Additional SAN's
+  * Skip as this is only needed if there are additional hostnames exist for the **its-live.jpl.nasa.gov**
 * UCS Project Number & UCS Task Number for billing purposes
-* LDAP Group Name: (for cert responsibility and contact purposes)
+  * Provide Project and Task Numbers for billing
+* LDAP Group Name: for cert responsibility and contact purposes
+  * If LDAP (mailing) group does not exist, log in to [dir.jpl.nasa.gov](https://dir.jpl.nasa.gov/groups/index.cgi) to create one
+  * Currently use newly created **its_live** LDAP group
