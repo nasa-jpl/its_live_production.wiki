@@ -11,5 +11,7 @@ In order to provision an Entrust Cert, we need to provide the following:
   * Provide Project and Task Numbers for billing
 * LDAP Group Name: for cert responsibility and contact purposes
   * If LDAP (mailing) group does not exist, log in to [dir.jpl.nasa.gov](https://dir.jpl.nasa.gov/groups/index.cgi) to create one
-  * Currently use newly created **its_live at jpl dot nasa dot gov** LDAP group
+  * Currently use newly created **its_live** LDAP group
   * To manage LDAP group (to add/delete members, to change member roles) please use the same [dir.jpl.nasa.gov](https://dir.jpl.nasa.gov/groups/index.cgi) site
+
+If renewing existing SSL certificate, please follow [JPL Cloud Help instructions](https://wiki.jpl.nasa.gov/pages/viewpage.action?pageId=462543363) on how to create CSR. It links to the [CSR tool](https://webhosting.jpl.nasa.gov/utilities/make_key_cert.html) which makes it very easy.
