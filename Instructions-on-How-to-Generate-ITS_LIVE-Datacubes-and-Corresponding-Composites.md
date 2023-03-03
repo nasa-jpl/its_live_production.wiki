@@ -17,12 +17,13 @@ To generate datacubes globally, please use the following command:
 python aws/run_batch.py -c tools/data/datacubes_definition.json -o v02_cubes.json
 ```
 
+### Specific Regions
 To generate datacubes for a specific region, you have to provide one of the following options:
 * Region definition as geojson file using `--processCubesWithinPolygon` command-line argument
 * A JSON list of datacubes of interest through `--processCubes` command-line argument
 * A file that lists datacubes of interest through `--processCubesFile` command-line argument
 
-### Alaska
+#### Alaska
 To generate datacubes for Alaska using region polygon as defined in `regions/Alaska.geojson` in YAML format and EPSG code of 3413:
 
 **Command to run:**
@@ -33,7 +34,7 @@ python aws/run_batch.py -c tools/data/datacubes_definition.json -o v02_ALA_cubes
 * Outputs datacube filenames as submitted to the AWS Batch processing in `filenames_v02_ALA_cubes.json` (appends `filenames_` to the `v02_ALA_cubes.json` output file)
 * Stores output from the script and verbose information about each AWS Batch job submitted in `v02_ALA_cubes.json`
 
-### HMA
+#### HMA
 At first, extract datacubes that correspond to the RGI codes of 13, 14, 15 from the datacube catalog using [extract_region_cubes.py](https://github.com/nasa-jpl/its_live_production/blob/main/src/tools/extract_region_cubes.py) script
 * NOTE: Alex updated datacube catalog with RGI code and region notation metadata as these are not part of the `tools/data/datacubes_definition.json` catalog
 
