@@ -2,6 +2,8 @@
 
 Since **its-live.jpl.nasa.gov** is a public facing site, we need to have a Public Cert from Entrust. 
 
+The certificate belongs to the **its-live** AWS account.
+
 ### Brand New Certificate
 Please follow [JPL Cloud Help instructions](https://wiki.jpl.nasa.gov/pages/viewpage.action?pageId=462543363) on how to create CSR. It links to the [CSR tool](https://webhosting.jpl.nasa.gov/utilities/make_key_cert.html) which makes it very easy.
 
