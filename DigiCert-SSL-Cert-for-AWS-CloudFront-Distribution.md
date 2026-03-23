@@ -29,9 +29,9 @@ Per [JPL SSL instructions](https://wiki.jpl.nasa.gov/pages/viewpage.action?pageI
    * under Certificate chain, copy and paste the content of the remaining portion of the generated certificate
 
 ### Re-new Existing Certificate
-If renewing existing SSL certificate, please login to the [JPL SSL certificates]( https://ssl.jpl.nasa.gov/CertificateRequests/MyCertificates) and renew existing certificate. The same private key, that was used to generate original SSL certificate, is used for renewed certificate, but it won't be required at the time of the renewal. 
+If renewing existing SSL certificate, please login to the [JPL SSL certificates]( https://ssl.jpl.nasa.gov/CertificateRequests/MyCertificates) and renew existing certificate. The same private key, that was used to generate original SSL certificate, is used for renewed certificate, but it won't be required at the time of the renewal. The private key is only required to import new certificate into AWS Certificate Manager (ACM).
 
-We follow the practice of importing renewed certificate as brand new certificate into ACM. This way you can switch back and forth in case there are issues.
+We follow the practice of importing a renewed certificate as a brand new certificate into ACM. This way you can switch back and forth in case there are issues. To import a new certificate, you must import the certificate in the __US East (N. Virginia)__ Region.
 
-Once new SSL certificate is imported into ACM, edit the CloudFormation distribution settings to use the new certificate ([AWS docs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-procedures.html)).
+Once new SSL certificate is imported into ACM, edit the CloudFormation distribution settings (General->Edit Settings) to use the new certificate ([AWS docs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-procedures.html)).
 
